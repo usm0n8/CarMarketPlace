@@ -38,8 +38,7 @@
       "FluentValidation.DependencyInjectionExtensions/11.11.0": {
         "type": "package",
         "dependencies": {
-          "FluentValidation": "11.11.0",
-          "Microsoft.Extensions.Dependencyinjection.Abstractions": "2.1.0"
+          "FluentValidation": "11.11.0"
         },
         "compile": {
           "lib/netstandard2.1/FluentValidation.DependencyInjectionExtensions.dll": {
@@ -513,19 +512,6 @@
         "buildMultiTargeting": {
           "buildMultiTargeting/Microsoft.Extensions.ApiDescription.Server.props": {},
           "buildMultiTargeting/Microsoft.Extensions.ApiDescription.Server.targets": {}
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection.Abstractions/2.1.0": {
-        "type": "package",
-        "compile": {
-          "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
-            "related": ".xml"
-          }
         }
       },
       "Microsoft.Extensions.DependencyModel/10.0.8": {
@@ -2558,19 +2544,6 @@
         "tools/net462/netstandard.dll"
       ]
     },
-    "Microsoft.Extensions.DependencyInjection.Abstractions/2.1.0": {
-      "sha512": "8/CtASu80UIoyG+r8FstrmZW5GLtXxzoYpjj3jV0FKZCL5CiFgSH3pAmqut/dC68mu7N1bU6v0UtKKL3gCUQGQ==",
-      "type": "package",
-      "path": "microsoft.extensions.dependencyinjection.abstractions/2.1.0",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
-        "lib/netstandard2.0/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
-        "microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512",
-        "microsoft.extensions.dependencyinjection.abstractions.nuspec"
-      ]
-    },
     "Microsoft.Extensions.DependencyModel/10.0.8": {
       "sha512": "vLyZVpxmduO2jx+76ggqnsA3m81kwMY3NkWciNTj5E+Nvqb0VihqCvQP89QsGONWp0AJwMZG+u9GzaCjDdFGNw==",
       "type": "package",
@@ -3231,19 +3204,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\murod\\.nuget\\packages\\": {}
+    "C:\\Users\\НР\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\WebApi\\WebApi.csproj",
+      "projectUniqueName": "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\WebApi\\WebApi.csproj",
       "projectName": "WebApi",
-      "projectPath": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\WebApi\\WebApi.csproj",
-      "packagesPath": "C:\\Users\\murod\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\WebApi\\obj\\",
+      "projectPath": "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\WebApi\\WebApi.csproj",
+      "packagesPath": "C:\\Users\\НР\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\WebApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\murod\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\НР\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -3255,11 +3228,11 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\Application\\Application.csproj": {
-              "projectPath": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\Application\\Application.csproj"
+            "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\Application\\Application.csproj": {
+              "projectPath": "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\Application\\Application.csproj"
             },
-            "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\Infrastructure\\Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\Infrastructure\\Infrastructure.csproj"
+            "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\Infrastructure\\Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\НР\\Desktop\\CarMarketPlaces\\MarketPlace\\Infrastructure\\Infrastructure.csproj"
             }
           }
         }
