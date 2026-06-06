@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "BkhEjxGGnsk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\murod\\Desktop\\c#-2\\4-month\\CleanArchitecturexCarMarketPlace\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\murod\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.8\\microsoft.extensions.dependencyinjection.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\murod\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.8\\microsoft.extensions.logging.abstractions.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
